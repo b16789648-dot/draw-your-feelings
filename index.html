@@ -13,12 +13,10 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Draw Your Feelings">
 
-<meta name="description" content="Draw Your Feelings">
-
-<link rel="icon" type="image/png" sizes="512x512" href="./icon-512.png">
-<link rel="apple-touch-icon" sizes="180x180" href="./icon-512.png">
-<link rel="manifest" href="./manifest.webmanifest">
-
+<!-- Static SVG Icon Fallback -->
+<link id="appFavicon" rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%23667eea'/%3E%3Cstop offset='52%25' stop-color='%23764ba2'/%3E%3Cstop offset='100%25' stop-color='%23f093fb'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' rx='112' fill='url(%23g)'/%3E%3Cpath d='M256 108c-86 0-156 64-156 144 0 74 58 134 134 134 18 0 30-12 30-28 0-8-3-15-8-21-5-6-8-13-8-21 0-17 14-30 31-30h35c54 0 98-42 98-94 0-48-68-84-156-84z' fill='%23ffffff' fill-opacity='0.96'/%3E%3Ccircle cx='178' cy='214' r='22' fill='%236ba8c9'/%3E%3Ccircle cx='226' cy='168' r='22' fill='%23ff6b6b'/%3E%3Ccircle cx='292' cy='168' r='22' fill='%23fdcb6e'/%3E%3Ccircle cx='342' cy='212' r='22' fill='%2378e08f'/%3E%3Ccircle cx='186' cy='278' r='20' fill='%239b7bb8'/%3E%3C/svg%3E">
+<link id="appleTouchIcon" rel="apple-touch-icon" sizes="180x180" href="">
+<link id="appManifest" rel="manifest" href="">
 
 <style>
     @import url('https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700;800&display=swap');
@@ -1759,23 +1757,23 @@
     <div class="emotions-grid">
         <div class="emotion-card" data-emotion="sad" onclick="openDrawPage('sad')">
             <svg class="face"><use href="#face-sad"/></svg>
-            <span class="name">Sadness · حزن</span>
+            <span class="name">Sadness</span>
         </div>
         <div class="emotion-card" data-emotion="angry" onclick="openDrawPage('angry')">
             <svg class="face"><use href="#face-angry"/></svg>
-            <span class="name">Anger · غضب</span>
+            <span class="name">Anger</span>
         </div>
         <div class="emotion-card" data-emotion="fear" onclick="openDrawPage('fear')">
             <svg class="face"><use href="#face-fear"/></svg>
-            <span class="name">Fear · خوف</span>
+            <span class="name">Fear</span>
         </div>
         <div class="emotion-card" data-emotion="anxious" onclick="openDrawPage('anxious')">
             <svg class="face"><use href="#face-anxious"/></svg>
-            <span class="name">Anxiety · قلق</span>
+            <span class="name">Anxiety</span>
         </div>
         <div class="emotion-card" data-emotion="happy" onclick="openDrawPage('happy')">
             <svg class="face"><use href="#face-happy"/></svg>
-            <span class="name">Joy · فرح</span>
+            <span class="name">Joy</span>
         </div>
     </div>
 </div>
@@ -1786,7 +1784,7 @@
         <button class="gal-back-btn" onclick="goHome()">&#8592; Back</button>
         <div class="gal-title-wrap" id="galTitleWrap">
             <svg class="face face-sm" id="galFace"><use href="#face-sad"/></svg>
-            <span id="galTitle">Sadness · حزن</span>
+            <span id="galTitle">Sadness</span>
         </div>
         <div style="width:76px"></div>
     </div>
@@ -2626,35 +2624,35 @@ async function confirmAction() {
    ========================================================================= */
 const EMOTIONS = {
     sad: {
-        name: 'Sadness · حزن',
+        name: 'Sadness',
         face: '#face-sad',
         color: '#6ba8c9',
         bg: 'linear-gradient(145deg, #a8d8ea, #6ba8c9)',
         textColor: '#1a5276'
     },
     angry: {
-        name: 'Anger · غضب',
+        name: 'Anger',
         face: '#face-angry',
         color: '#ff6b6b',
         bg: 'linear-gradient(145deg, #ffb3b3, #ff6b6b)',
         textColor: '#7b241c'
     },
     fear: {
-        name: 'Fear · خوف',
+        name: 'Fear',
         face: '#face-fear',
         color: '#9b7bb8',
         bg: 'linear-gradient(145deg, #d5c6e0, #9b7bb8)',
         textColor: '#4a235a'
     },
     anxious: {
-        name: 'Anxiety · قلق',
+        name: 'Anxiety',
         face: '#face-anxious',
         color: '#fdcb6e',
         bg: 'linear-gradient(145deg, #ffeaa7, #fdcb6e)',
         textColor: '#7d6608'
     },
     happy: {
-        name: 'Joy · فرح',
+        name: 'Joy',
         face: '#face-happy',
         color: '#78e08f',
         bg: 'linear-gradient(145deg, #b8e994, #78e08f)',
