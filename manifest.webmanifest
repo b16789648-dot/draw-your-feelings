@@ -1,6 +1,6 @@
 {
   "name": "Draw Your Feelings",
-  "short_name": "Feelings",
+    "short_name": "DYF",
   "description": "Express your feelings",
   "scope": "/draw-your-feelings/",
   "start_url": "/draw-your-feelings/",
