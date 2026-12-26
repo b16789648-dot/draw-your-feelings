@@ -1,7 +1,7 @@
 {
   "name": "Draw Your Feelings",
-  "short_name": "DrawYourFeelings",
-  "description": "Express your feelings through colors, drawings, and private notes.",
+  "short_name": "Feelings",
+  "description": "Express your feelings",
   "scope": "/draw-your-feelings/",
   "start_url": "/draw-your-feelings/",
   "display": "standalone",
@@ -12,7 +12,13 @@
       "src": "./icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }
